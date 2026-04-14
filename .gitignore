@@ -1,0 +1,27 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data & large artifacts (do NOT commit)
+dataset/
+**/dataset/
+
+# Training artifacts
+hamil_net/checkpoints/
+hamil_net/results/
+hamil_net/logs/
+hamil_net/runs/
+
+# Notebooks/exports
+*.ipynb_checkpoints
+

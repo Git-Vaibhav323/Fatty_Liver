@@ -1,0 +1,27 @@
+HAMIL-Net Dataset Inspection Report
+========================================================================
+Root: D:\VGG19-main\VGG19-main\dataset
+
+--- Folder names and file counts ---
+  test\Benign: 40 files
+  test\Malignant: 87 files
+  test\Normal: 20 files
+  train\Benign: 160 files
+  train\Malignant: 348 files
+  train\Normal: 80 files
+
+--- Unique file extensions ---
+  .jpg: 735
+
+--- Image counts by top-level folder (proxy for class folders) ---
+  test: 147 images
+  train: 588 images
+
+--- Sample image shapes (up to 5) ---
+1.jpg: size=(768,1024) mode=RGB channels=3
+101.jpg: size=(576,720) mode=RGB channels=3
+103.jpg: size=(576,768) mode=RGB channels=3
+105.jpg: size=(480,640) mode=RGB channels=3
+108.jpg: size=(768,1024) mode=RGB channels=3
+
+End of report.
